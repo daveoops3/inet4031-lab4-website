@@ -12,5 +12,13 @@ We have to connect to them remotely
 
 This Lab explores that concept.
 
+Dave:
+
+What I did in this lab.
+
+I added my name to the webpage
+I changed the text in the html to describe the purpose of the website
+I also changed the background color to a lightblue
+
 
 
